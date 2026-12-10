@@ -1,0 +1,6 @@
+{
+  "versionCode": 6,
+  "versionName": "2.4",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.4.apk",
+  "changelog": "1. 新增目标距离(km)输入，自动换算圈数\n2. KML 精简为两份：田径跑道/运动场区域\n3. 里程按 Haversine 计算"
+}
