@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "3.0.0",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v3.0.0.apk",
-  "changelog": "1. 包名改为 com.runfast.app（规避按包名检测）\n2. 移除 ACCESS_MOCK_LOCATION 声明\n3. 参数自动记忆\n4. 参数页可导入 JSON"
+  "versionCode": 19,
+  "versionName": "3.0.1",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v3.0.1.apk",
+  "changelog": "1. 全新图标（闪电圆环 + RUNFAST）\n2. 包名 com.runfast.app 不变"
 }
