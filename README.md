@@ -145,7 +145,7 @@ App 会依次尝试 `urls` 里的地址，第一个成功的就用。
 | 包名 | `com.rf.nfc` |
 | 大小 | 15 KB |
 | minSdk | 21 |
-| 下载 | [NFC-Reader-v1.1.apk](https://github.com/huerz/runfast-personal/raw/main/NFC-Reader-v1.1.apk) |
+| 下载 | [NFC-Reader-v1.1.apk](https://github.com/huerz/runfast-personal/raw/main/tools/NFC-Reader-v1.1.apk) |
 
 碰卡显示：UID、协议栈、芯片型号（Ultralight type / Classic 容量）、
 全部 NDEF 记录（网址 / 扩展记录含 `android.com:pkg` 包名 / MIME / 文本）。
