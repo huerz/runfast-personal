@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.8.3",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.8.3.apk",
-  "changelog": "1. 去掉当前位置的圆点，只保留方向箭头\n2. 箭头尺寸 19dp -> 17dp"
+  "versionCode": 14,
+  "versionName": "2.9.0",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.9.0.apk",
+  "changelog": "1. 跑步页新增「最近记录」，保存每次距离/用时/配速\n2. 通知常驻 + 划掉不杀服务\n3. 进度每 6 秒存盘，进程被杀后 3 分钟内能接着跑"
 }
