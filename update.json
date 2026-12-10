@@ -1,12 +1,12 @@
 {
-  "versionCode": 35,
-  "versionName": "2.2.2",
+  "versionCode": 36,
+  "versionName": "2.3.0",
   "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
   "urls": [
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.2.2/Runfast-v2.2.2.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.2.2/Runfast-v2.2.2.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.3.0/Runfast-v2.3.0.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.3.0/Runfast-v2.3.0.apk"
   ],
-  "changelog": "1. 默认加载内置三路线（不再被旧 last.kml 顶掉）\n2. 修复邀请二维码 404"
+  "changelog": "1. 关掉 R8 混淆（修启动崩溃）\n2. 内置三路线，装完即用\n3. 保留自定义 KML 浏览"
 }
