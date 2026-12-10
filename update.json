@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "2.3.3",
+  "versionCode": 31,
+  "versionName": "2.1.4",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
@@ -8,5 +8,5 @@
     "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.3.3/Runfast-v2.3.3.apk",
     "https://github.com/huerz/runfast-personal/releases/download/v2.3.3/Runfast-v2.3.3.apk"
   ],
-  "changelog": "1. 修复部分机型启动闪退（语言设置在 onCreate 之前调用）\n2. 语言只在手动切换时生效"
+  "changelog": "回滚到 v2.1.4（已知可正常启动）\nv2.2.x / v2.3.x 存在部分机型启动闪退问题，排查中"
 }
