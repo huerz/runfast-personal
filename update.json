@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.8.2",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.8.2.apk",
-  "changelog": "1. 下载后校验 APK 版本，装错会明确报错\n2. 安装包文件名带版本号，不再复用旧文件"
+  "versionCode": 13,
+  "versionName": "2.8.3",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.8.3.apk",
+  "changelog": "1. 去掉当前位置的圆点，只保留方向箭头\n2. 箭头尺寸 19dp -> 17dp"
 }
