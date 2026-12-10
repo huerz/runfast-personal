@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.6.apk",
-  "changelog": "1. 更新源优先级改为 GitHub Pages 优先\n2. 检查更新只需点一下，不用填地址\n3. 固定文件名 update.json，发版不再换名"
+  "versionCode": 9,
+  "versionName": "2.7",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.7.apk",
+  "changelog": "1. 全新浅色界面（绿主色 + 圆角卡片）\n2. 大号距离/用时/配速/速度显示\n3. 地图方向箭头缩小到 19dp\n4. 顶部显示版本号"
 }
