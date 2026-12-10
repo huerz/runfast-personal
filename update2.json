@@ -1,6 +1,0 @@
-{
-  "versionCode": 2,
-  "versionName": "2.0",
-  "url": "https://fastly.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.apk",
-  "changelog": "1. 修复已知问题\n2. 优化悬浮窗地图加载\n3. 走 fastly CDN 节点"
-}
