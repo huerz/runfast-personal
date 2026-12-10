@@ -135,3 +135,19 @@ App 会依次尝试 `urls` 里的地址，第一个成功的就用。
 | v2.1.3 | 二维码改直链 |
 | v2.1.1 | 下载支持 4 源自动切换 |
 | v2.1.0 | 版本号重置基准；配速直填 |
+
+## NFC 读卡器（独立小工具）
+
+15 KB 的极简 NFC 读卡器，纯系统 API，零第三方依赖。
+
+| 项 | 值 |
+|---|---|
+| 包名 | `com.rf.nfc` |
+| 大小 | 15 KB |
+| minSdk | 21 |
+| 下载 | [NFC-Reader-v1.1.apk](https://github.com/huerz/runfast-personal/raw/main/NFC-Reader-v1.1.apk) |
+
+碰卡显示：UID、协议栈、芯片型号（Ultralight type / Classic 容量）、
+全部 NDEF 记录（网址 / 扩展记录含 `android.com:pkg` 包名 / MIME / 文本）。
+
+连续读多张会追加不覆盖，支持一键复制全部。
