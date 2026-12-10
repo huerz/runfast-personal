@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.8.1",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.8.1.apk",
-  "changelog": "1. 修复按钮被主题强制染色（灰字/绿底）\n2. 版本号改为三段式 2.8.1\n3. 检查更新按钮文字改深色"
+  "versionCode": 12,
+  "versionName": "2.8.2",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.8.2.apk",
+  "changelog": "1. 下载后校验 APK 版本，装错会明确报错\n2. 安装包文件名带版本号，不再复用旧文件"
 }
