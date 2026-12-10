@@ -1,12 +1,12 @@
 {
-  "versionCode": 33,
-  "versionName": "2.2.0",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.2.0.apk",
+  "versionCode": 34,
+  "versionName": "2.2.1",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
   "urls": [
-    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.2.0.apk",
-    "https://huerz.github.io/runfast-personal/Runfast-v2.2.0.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.2.0/Runfast-v2.2.0.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.2.0/Runfast-v2.2.0.apk"
+    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
+    "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.2.1/Runfast-v2.2.1.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.2.1/Runfast-v2.2.1.apk"
   ],
-  "changelog": "1. R8 混淆 + 资源压缩，体积 2.48 MB\n2. 类名全部改写\n3. 界面英文\n4. 移除调试日志"
+  "changelog": "1. 修复邀请二维码 404（改用固定文件名 latest）\n2. 混淆版 2.48 MB"
 }
