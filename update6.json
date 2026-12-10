@@ -1,0 +1,6 @@
+{
+  "versionCode": 5,
+  "versionName": "2.3",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.3.apk",
+  "changelog": "1. 修复密集轨迹里程算不出来（3km 只跑 250m 就停）\n2. 方向标换成 3D 导航箭头，随弯道旋转\n3. 航向角平滑，拐弯不再乱甩"
+}
