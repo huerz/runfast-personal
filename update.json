@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.9.2",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.9.2.apk",
-  "changelog": "1. 下载更新时显示进度条 + 百分比\n2. 下载可取消\n3. 与主界面地图 zoom 统一"
+  "versionCode": 17,
+  "versionName": "2.9.3",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.9.3.apk",
+  "changelog": "1. 下载弹窗至少停留 0.9 秒，能看到进度条\n2. 下载完成提示文件大小\n3. 去掉 manifest 过时的 package 属性"
 }
