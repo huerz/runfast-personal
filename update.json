@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.9.0",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.9.0.apk",
-  "changelog": "1. 跑步页新增「最近记录」，保存每次距离/用时/配速\n2. 通知常驻 + 划掉不杀服务\n3. 进度每 6 秒存盘，进程被杀后 3 分钟内能接着跑"
+  "versionCode": 15,
+  "versionName": "2.9.1",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.9.1.apk",
+  "changelog": "1. 主界面地图与悬浮窗地图统一 zoom（固定 320dp 参考框）\n2. 悬浮窗改为拿到真实尺寸后再画轨迹\n3. 修复两处轨迹显示范围/方向不一致"
 }
