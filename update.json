@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.5",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.5.apk",
-  "changelog": "1. 更新源内置，不用再手填地址\n2. 多源自动回退（raw / Pages / jsDelivr）\n3. 固定文件名 update.json，不再换名\n4. 自动跳过旧缓存"
+  "versionCode": 8,
+  "versionName": "2.6",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.6.apk",
+  "changelog": "1. 更新源优先级改为 GitHub Pages 优先\n2. 检查更新只需点一下，不用填地址\n3. 固定文件名 update.json，发版不再换名"
 }
