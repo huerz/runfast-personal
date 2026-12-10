@@ -1,12 +1,12 @@
 {
-  "versionCode": 38,
-  "versionName": "2.3.2",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
+  "versionCode": 39,
+  "versionName": "2.3.3",
+  "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
-    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.3.2/Runfast-v2.3.2.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.3.2/Runfast-v2.3.2.apk"
+    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.3.3/Runfast-v2.3.3.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.3.3/Runfast-v2.3.3.apk"
   ],
-  "changelog": "1. 新增语言切换（中文 / English）\n2. 默认中文，可在「更多」页切换\n3. 文案提取为 strings 资源"
+  "changelog": "1. 修复部分机型启动闪退（语言设置在 onCreate 之前调用）\n2. 语言只在手动切换时生效"
 }
