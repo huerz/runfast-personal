@@ -1,6 +1,0 @@
-{
-  "versionCode": 4,
-  "versionName": "2.2",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.2.apk",
-  "changelog": "1. 修复密集轨迹里程算不出来（Vincenty->Haversine）\n2. 方向标改为扇形，拐弯更顺\n3. 航向平滑处理"
-}
