@@ -1,12 +1,12 @@
 {
-  "versionCode": 40,
-  "versionName": "2.4.0",
+  "versionCode": 41,
+  "versionName": "2.4.1",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.4.0/Runfast-v2.4.0.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.4.0/Runfast-v2.4.0.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.4.1/Runfast-v2.4.1.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.4.1/Runfast-v2.4.1.apk"
   ],
-  "changelog": "1. 新增 NFC 工具页（读卡自动填充 + 模拟 NFC 跳转）\n2. 支持自定义 URL 与包名，历史记录\n3. 内置三路线优先加载"
+  "changelog": "1. 全部界面改为中文\n2. NFC 工具页中文化\n3. 内置三路线 + 模拟碰卡"
 }
