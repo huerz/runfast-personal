@@ -1,12 +1,12 @@
 {
-  "versionCode": 27,
-  "versionName": "2.1.0",
-  "url": "https://huerz.github.io/runfast-personal/Runfast-v2.1.0.apk",
+  "versionCode": 28,
+  "versionName": "2.1.1",
+  "url": "https://huerz.github.io/runfast-personal/Runfast-v2.1.1.apk",
   "urls": [
-    "https://huerz.github.io/runfast-personal/Runfast-v2.1.0.apk",
-    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.1.0.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.1.0/Runfast-v2.1.0.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.1.0/Runfast-v2.1.0.apk"
+    "https://huerz.github.io/runfast-personal/Runfast-v2.1.1.apk",
+    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.1.1.apk",
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.1.1/Runfast-v2.1.1.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.1.1/Runfast-v2.1.1.apk"
   ],
-  "changelog": "版本号重置为 2.1.0 基准\n1. 参数页直接填配速\n2. 三路线自动选路\n3. 历史记录 / 邀请好友"
+  "changelog": "1. 下载更新支持多源自动切换（4 个源）\n2. 源失败会提示并自动换下一个"
 }
