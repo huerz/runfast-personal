@@ -1,12 +1,12 @@
 {
-  "versionCode": 32,
-  "versionName": "2.1.5",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.1.5.apk",
+  "versionCode": 33,
+  "versionName": "2.2.0",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.2.0.apk",
   "urls": [
-    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.1.5.apk",
-    "https://huerz.github.io/runfast-personal/Runfast-v2.1.5.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.1.5/Runfast-v2.1.5.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.1.5/Runfast-v2.1.5.apk"
+    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.2.0.apk",
+    "https://huerz.github.io/runfast-personal/Runfast-v2.2.0.apk",
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.2.0/Runfast-v2.2.0.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.2.0/Runfast-v2.2.0.apk"
   ],
-  "changelog": "1. 新增更新红点：有新版时「更多」图标右上角显示圆点\n2. 启动后静默检查版本\n3. 修复双光标（只写 GPS）"
+  "changelog": "1. R8 混淆 + 资源压缩，体积 2.48 MB\n2. 类名全部改写\n3. 界面英文\n4. 移除调试日志"
 }
