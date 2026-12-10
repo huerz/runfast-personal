@@ -1,12 +1,12 @@
 {
-  "versionCode": 28,
-  "versionName": "2.1.1",
-  "url": "https://huerz.github.io/runfast-personal/Runfast-v2.1.1.apk",
+  "versionCode": 29,
+  "versionName": "2.1.2",
+  "url": "https://huerz.github.io/runfast-personal/Runfast-v2.1.2.apk",
   "urls": [
-    "https://huerz.github.io/runfast-personal/Runfast-v2.1.1.apk",
-    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.1.1.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.1.1/Runfast-v2.1.1.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.1.1/Runfast-v2.1.1.apk"
+    "https://huerz.github.io/runfast-personal/Runfast-v2.1.2.apk",
+    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.1.2.apk",
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.1.2/Runfast-v2.1.2.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.1.2/Runfast-v2.1.2.apk"
   ],
-  "changelog": "1. 下载更新支持多源自动切换（4 个源）\n2. 源失败会提示并自动换下一个"
+  "changelog": "1. 邀请二维码改为短链，扫码更快\n2. 提示用系统浏览器/Chrome 扫码\n3. 多源下载"
 }
