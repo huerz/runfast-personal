@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.8",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.8.apk",
-  "changelog": "1. 底部导航：跑步 / 参数 / 更多 三页\n2. 首页只留大数字+地图+控制\n3. 参数页集中所有设置\n4. 更多页放悬浮窗/更新/版本信息"
+  "versionCode": 11,
+  "versionName": "2.8.1",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.8.1.apk",
+  "changelog": "1. 修复按钮被主题强制染色（灰字/绿底）\n2. 版本号改为三段式 2.8.1\n3. 检查更新按钮文字改深色"
 }
