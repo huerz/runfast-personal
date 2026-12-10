@@ -1,6 +1,12 @@
 {
   "versionCode": 25,
   "versionName": "3.1.1",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v3.1.1.apk",
-  "changelog": "1. 速度下方显示实时配速换算\n2. 点配速可弹窗输入 5'40 自动换算速度"
+  "url": "https://ghproxy.net/https://github.com/huerz/runfast-personal/releases/download/v3.1.1/Runfast-v3.1.1.apk",
+  "urls": [
+    "https://ghproxy.net/https://github.com/huerz/runfast-personal/releases/download/v3.1.1/Runfast-v3.1.1.apk",
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v3.1.1/Runfast-v3.1.1.apk",
+    "https://cdn.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v3.1.1.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v3.1.1/Runfast-v3.1.1.apk"
+  ],
+  "changelog": "1. 速度下方显示实时配速换算\n2. 点配速可弹窗输入 5'40 自动换算速度\n3. 三条路线自动选路"
 }
