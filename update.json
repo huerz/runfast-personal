@@ -1,12 +1,12 @@
 {
-  "versionCode": 34,
-  "versionName": "2.2.1",
+  "versionCode": 35,
+  "versionName": "2.2.2",
   "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
   "urls": [
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.2.1/Runfast-v2.2.1.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.2.1/Runfast-v2.2.1.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.2.2/Runfast-v2.2.2.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.2.2/Runfast-v2.2.2.apk"
   ],
-  "changelog": "1. 修复邀请二维码 404（改用固定文件名 latest）\n2. 混淆版 2.48 MB"
+  "changelog": "1. 默认加载内置三路线（不再被旧 last.kml 顶掉）\n2. 修复邀请二维码 404"
 }
