@@ -2,49 +2,91 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Runfast v2.1 下载</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runfast · 下载</title>
 <style>
-  *{box-sizing:border-box}
-  body{margin:0;padding:24px 18px 40px;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
-       background:linear-gradient(180deg,#0b0f14,#12203a 60%,#0b0f14);color:#e8eaed;min-height:100vh}
-  .card{max-width:520px;margin:0 auto;background:#151a22;border:1px solid #232a36;border-radius:18px;padding:22px}
-  h1{margin:0 0 6px;font-size:22px}
-  .sub{color:#8b93a7;font-size:13px;margin-bottom:18px}
-  .btn{display:block;text-align:center;text-decoration:none;padding:16px;border-radius:14px;
-       background:linear-gradient(135deg,#1f6feb,#22d3a6);color:#fff;font-size:17px;font-weight:700;margin:14px 0 10px}
-  .btn:active{opacity:.85}
-  .meta{font-size:12px;color:#7d8598;line-height:1.9;word-break:break-all}
-  .tip{background:#0e1420;border:1px solid #1e2635;border-radius:12px;padding:14px;margin-top:16px;font-size:13px;line-height:1.8;color:#a8b0c0}
-  b{color:#22d3a6}
-  ol{margin:8px 0 0 18px;padding:0}
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #0a1a18;
+    color: #e6f2ee;
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px;
+  }
+  .wrap { width: 100%; max-width: 420px; text-align: center; }
+  .logo {
+    width: 96px; height: 96px; margin: 0 auto 20px;
+    border-radius: 24px;
+    background: linear-gradient(160deg, #0f2a26, #0c2822);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 12px 32px rgba(34,211,166,.18);
+  }
+  .logo svg { width: 62px; height: 62px; }
+  h1 { font-size: 26px; letter-spacing: 2px; margin-bottom: 6px; }
+  .ver {
+    display: inline-block; font-size: 12px; padding: 3px 10px;
+    border-radius: 999px; background: rgba(34,211,166,.14);
+    color: #22d3a6; margin-bottom: 22px;
+  }
+  .btn {
+    display: block; padding: 16px; border-radius: 16px;
+    background: #22d3a6; color: #06201b;
+    font-weight: 700; font-size: 16px; text-decoration: none;
+    margin-bottom: 12px; transition: .18s;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn.ghost {
+    background: transparent; color: #9fb8b1;
+    border: 1px solid rgba(159,184,177,.28); font-weight: 500; font-size: 14px;
+  }
+  .qr {
+    margin: 24px auto 10px; width: 190px; height: 190px;
+    background: #fff; border-radius: 16px; padding: 10px;
+  }
+  .qr img { width: 100%; height: 100%; display: block; }
+  .tip { font-size: 12px; color: #6f8a83; line-height: 1.9; margin-top: 14px; }
+  .tip b { color: #9fb8b1; font-weight: 500; }
+  .foot { margin-top: 26px; font-size: 11px; color: #4c635d; }
+  a.plain { color: #22d3a6; text-decoration: none; }
 </style>
 </head>
 <body>
-<div class="card">
-  <h1>Runfast v2.1</h1>
-  <div class="sub">校园跑步路线模拟 · 高德地图悬浮窗 · 平滑变速</div>
+<div class="wrap">
 
-  <a class="btn" href="https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.1.apk">
-    下载 APK（5.41 MB）
-  </a>
-
-  <div class="meta">
-    版本：v2.1（versionCode 3）<br>
-    SHA256：0D70F4F66BA4BF2D43BD3A05EA322A4198BA18829A79C9D57AF610E873580005
+  <div class="logo">
+    <svg viewBox="0 0 100 100" fill="none">
+      <circle cx="50" cy="50" r="36" stroke="#22d3a6" stroke-width="7"
+              stroke-linecap="round" stroke-dasharray="170 60" transform="rotate(-40 50 50)"/>
+      <path d="M56 14 L30 54 H47 L41 86 L70 44 H52 Z" fill="#22d3a6"/>
+    </svg>
   </div>
 
-  <div class="tip">
-    <b>安装步骤</b>
-    <ol>
-      <li>下载后点安装，允许「未知来源」</li>
-      <li>设置 → 开发者选项 → 选择模拟位置信息应用 → 选 Runfast</li>
-      <li>给 Runfast 开「悬浮窗」「通知」「位置（精确）」「电池无限制」</li>
-      <li>打开 App，导入 KML，设速度 3.00、加速度值 10，点开始</li>
-    </ol>
-    <div style="margin-top:10px;color:#7d8598">
-      打不开下载按钮？把本页链接复制到手机浏览器再试。
-    </div>
+  <h1>RUNFAST</h1>
+  <div class="ver">v3.1.1 · versionCode 25</div>
+
+  <a class="btn" href="https://ghproxy.net/https://github.com/huerz/runfast-personal/releases/download/v3.1.1/Runfast-v3.1.1.apk">
+    下载 APK（5.5 MB）
+  </a>
+  <a class="btn ghost" href="https://github.com/huerz/runfast-personal/releases">
+    查看全部版本
+  </a>
+
+  <div class="qr">
+    <img src="docs/qr-page.png" alt="扫码下载">
+  </div>
+  <div class="tip">微信 / 浏览器 扫码打开本页</div>
+
+  <div class="tip" style="margin-top:22px;text-align:left;background:rgba(255,255,255,.03);padding:16px;border-radius:14px">
+    <b>安装步骤</b><br>
+    1. 下载 APK，允许「安装未知应用」<br>
+    2. 装完去 设置 → 开发者选项<br>
+    3. 「选择模拟位置信息应用」选 <b>Runfast</b><br>
+    4. 打开 App → 参数页选轨迹 → 跑步页开始
+  </div>
+
+  <div class="foot">
+    包名 com.runfast.app · <a class="plain" href="https://github.com/huerz/runfast-personal">GitHub</a>
   </div>
 </div>
 </body>
