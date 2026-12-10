@@ -1,12 +1,12 @@
 {
-  "versionCode": 37,
-  "versionName": "2.3.1",
+  "versionCode": 38,
+  "versionName": "2.3.2",
   "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
   "urls": [
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.3.1/Runfast-v2.3.1.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.3.1/Runfast-v2.3.1.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.3.2/Runfast-v2.3.2.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.3.2/Runfast-v2.3.2.apk"
   ],
-  "changelog": "1. Fix startup self-launch loop\n2. Built-in routes load first\n3. R8 obfuscation off"
+  "changelog": "1. 新增语言切换（中文 / English）\n2. 默认中文，可在「更多」页切换\n3. 文案提取为 strings 资源"
 }
