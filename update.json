@@ -1,12 +1,12 @@
 {
-  "versionCode": 26,
-  "versionName": "3.2.0",
-  "url": "https://ghproxy.net/https://github.com/huerz/runfast-personal/releases/download/v3.2.0/Runfast-v3.2.0.apk",
+  "versionCode": 27,
+  "versionName": "2.1.0",
+  "url": "https://ghproxy.net/https://github.com/huerz/runfast-personal/releases/download/v2.1.0/Runfast-v2.1.0.apk",
   "urls": [
-    "https://ghproxy.net/https://github.com/huerz/runfast-personal/releases/download/v3.2.0/Runfast-v3.2.0.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v3.2.0/Runfast-v3.2.0.apk",
-    "https://cdn.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v3.2.0.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v3.2.0/Runfast-v3.2.0.apk"
+    "https://ghproxy.net/https://github.com/huerz/runfast-personal/releases/download/v2.1.0/Runfast-v2.1.0.apk",
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.1.0/Runfast-v2.1.0.apk",
+    "https://cdn.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v2.1.0.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.1.0/Runfast-v2.1.0.apk"
   ],
-  "changelog": "1. 参数页改为「配速」，直接填 5'40\n2. ± 按钮每次调 3 秒\n3. 旧参数自动换算，不用重填"
+  "changelog": "版本号重置为 2.1.0 基准\n1. 参数页直接填配速\n2. 三路线自动选路\n3. 历史记录 / 邀请好友"
 }
