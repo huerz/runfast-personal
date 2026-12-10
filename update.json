@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.0.4",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v3.0.4.apk",
-  "changelog": "1. 启动异常会弹框显示原因\n2. 崩溃日志落盘\n3. 修正 CrashHandler 调用时机"
+  "versionCode": 24,
+  "versionName": "3.1.0",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v3.1.0.apk",
+  "changelog": "1. 三条路线合进一个 KML，按目标距离自动选路\n2. 参数页精简为速度/目标距离/变速幅度\n3. 参数页底部新增使用说明与配速步频对照\n4. 更多页新增「邀请好友下载」，含网址与二维码\n5. 内置 tracks.kml 作为默认路线"
 }
