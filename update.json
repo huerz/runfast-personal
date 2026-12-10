@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "3.0.1",
-  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v3.0.1.apk",
-  "changelog": "1. 全新图标（闪电圆环 + RUNFAST）\n2. 包名 com.runfast.app 不变"
+  "versionCode": 21,
+  "versionName": "3.0.3",
+  "url": "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-v3.0.3.apk",
+  "changelog": "1. 恢复 ACCESS_MOCK_LOCATION 声明（系统列表才能选到本应用）\n2. 补 FOREGROUND_SERVICE_DATA_SYNC 权限\n3. 加崩溃日志捕获，闪退后下次打开会弹日志"
 }
