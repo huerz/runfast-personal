@@ -1,11 +1,11 @@
 {
-  "versionCode": 43,
-  "versionName": "2.4.3",
+  "versionCode": 44,
+  "versionName": "2.4.4",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.4.3/Runfast-v2.4.3.apk"
+    "https://github.com/huerz/runfast-personal/releases/download/v2.4.4/Runfast-v2.4.4.apk"
   ],
-  "changelog": "1. 模拟碰卡时附带伪造的 Tag 对象\n2. 输入内容自动保存，不再被清空"
+  "changelog": "1. 自动解析 render.alipay.com 里的 scheme 参数\n2. 用 alipay:// 跳转（不再打开网页）\n3. 输入内容自动保存"
 }
