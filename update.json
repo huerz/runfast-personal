@@ -1,11 +1,11 @@
 {
-  "versionCode": 48,
-  "versionName": "2.4.8",
+  "versionCode": 49,
+  "versionName": "2.4.9",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.4.8/Runfast-v2.4.8.apk"
+    "https://github.com/huerz/runfast-personal/releases/download/v2.4.9/Runfast-v2.4.9.apk"
   ],
-  "changelog": "1. 恢复带伪造 Tag 的跳转（第一优先）\n2. 保留六级降级尝试\n3. 平板双 provider 定位"
+  "changelog": "1. 模拟碰卡前先诊断链接可处理性\n2. 显示哪些 App 能处理、支付宝是否安装"
 }
