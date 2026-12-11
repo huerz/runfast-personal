@@ -1,12 +1,11 @@
 {
-  "versionCode": 42,
-  "versionName": "2.4.2",
+  "versionCode": 43,
+  "versionName": "2.4.3",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.4.2/Runfast-v2.4.2.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.4.2/Runfast-v2.4.2.apk"
+    "https://github.com/huerz/runfast-personal/releases/download/v2.4.3/Runfast-v2.4.3.apk"
   ],
-  "changelog": "1. 剩余英文全部中文化（NFC 工具、路线数、路径信息、累计里程）\n2. 状态栏文案中文化"
+  "changelog": "1. 模拟碰卡时附带伪造的 Tag 对象\n2. 输入内容自动保存，不再被清空"
 }
