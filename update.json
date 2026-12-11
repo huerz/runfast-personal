@@ -1,12 +1,12 @@
 {
-  "versionCode": 59,
-  "versionName": "2.7.0",
+  "versionCode": 60,
+  "versionName": "2.7.1",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.7.0/Runfast-v2.7.0.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.7.0/Runfast-v2.7.0.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.7.1/Runfast-v2.7.1.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.7.1/Runfast-v2.7.1.apk"
   ],
-  "changelog": "1. 应用内绘制路线：点地图加点、撤销、清除、保存\n2. 右上角放大镜搜索地名定位（Nominatim）\n3. 绘制时可切卫星图 / 标准图\n4. 长按「绘制」列出已画路线，选来跑"
+  "changelog": "1. 底部导航栏新增「绘制」tab，点开即绘制路线页\n2. 参数页绘制按钮保留，长按列出已画路线"
 }
