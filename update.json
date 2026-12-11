@@ -1,12 +1,12 @@
 {
-  "versionCode": 61,
-  "versionName": "2.7.2",
+  "versionCode": 62,
+  "versionName": "2.7.3",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.7.2/Runfast-v2.7.2.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.7.2/Runfast-v2.7.2.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.7.3/Runfast-v2.7.3.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.7.3/Runfast-v2.7.3.apk"
   ],
-  "changelog": "1. 绘制页加定位按钮（右下角 ◎）\n2. 瓦片磁盘缓存，第二次打开秒出图\n3. 并发 2→6，首屏快 3 倍\n4. 修复双指缩放卡顿（父级瓦片回退 + 缩放中不请求）"
+  "changelog": "1. 修复双指缩放完全没反应（累计比例判断）\n2. 内置 KML 加密：点间距 4.2m → 2.0m，移动更平滑\n3. 修正 Placemark 名字错位"
 }
