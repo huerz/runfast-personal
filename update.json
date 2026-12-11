@@ -1,11 +1,11 @@
 {
-  "versionCode": 44,
-  "versionName": "2.4.4",
+  "versionCode": 45,
+  "versionName": "2.4.5",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.4.4/Runfast-v2.4.4.apk"
+    "https://github.com/huerz/runfast-personal/releases/download/v2.4.5/Runfast-v2.4.5.apk"
   ],
-  "changelog": "1. 自动解析 render.alipay.com 里的 scheme 参数\n2. 用 alipay:// 跳转（不再打开网页）\n3. 输入内容自动保存"
+  "changelog": "1. 模拟碰卡改为四级尝试，原始链接优先\n2. 修复「没有应用可以处理这个链接」"
 }
