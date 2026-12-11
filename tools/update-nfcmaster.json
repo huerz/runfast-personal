@@ -1,0 +1,10 @@
+{
+  "versionCode": 3,
+  "versionName": "2.1",
+  "url": "https://huerz.github.io/runfast-personal/tools/NFCmaster-latest.apk",
+  "urls": [
+    "https://huerz.github.io/runfast-personal/tools/NFCmaster-latest.apk",
+    "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/tools/NFCmaster-latest.apk"
+  ],
+  "changelog": "1. 双通道读卡（readerMode + 前台分发）\n2. 去掉导致 readerMode 失效的 BARCODE flag\n3. 改名 NFCmaster\n4. 新增检查更新"
+}
