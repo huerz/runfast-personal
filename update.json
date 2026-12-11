@@ -1,11 +1,11 @@
 {
-  "versionCode": 46,
-  "versionName": "2.4.6",
+  "versionCode": 47,
+  "versionName": "2.4.7",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.4.6/Runfast-v2.4.6.apk"
+    "https://github.com/huerz/runfast-personal/releases/download/v2.4.7/Runfast-v2.4.7.apk"
   ],
-  "changelog": "1. 恢复 NETWORK provider 注入（平板可用）\n2. 两个 provider 共用时间戳，不会双光标\n3. 模拟碰卡原始链接优先"
+  "changelog": "1. 模拟碰卡五级尝试，不指定包名优先\n2. 平板双 provider 定位修复"
 }
