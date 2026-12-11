@@ -1,11 +1,12 @@
 {
-  "versionCode": 49,
-  "versionName": "2.4.9",
+  "versionCode": 50,
+  "versionName": "2.5.0",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.4.9/Runfast-v2.4.9.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.5.0/Runfast-v2.5.0.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.5.0/Runfast-v2.5.0.apk"
   ],
-  "changelog": "1. 模拟碰卡前先诊断链接可处理性\n2. 显示哪些 App 能处理、支付宝是否安装"
+  "changelog": "1. 源码重构：core/data/net/service/ui 五层\n2. 卡片跳转改用 NFC 发现型 Intent\n3. 补 queries 声明 + 诊断功能\n4. 平板双 provider 定位"
 }
