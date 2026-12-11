@@ -151,3 +151,27 @@ App 会依次尝试 `urls` 里的地址，第一个成功的就用。
 全部 NDEF 记录（网址 / 扩展记录含 `android.com:pkg` 包名 / MIME / 文本）。
 
 连续读多张会追加不覆盖，支持一键复制全部。
+
+## 源码架构
+
+```
+com.runfast.app
+├── core/            数据处理
+│   ├── Route        路线值对象（不可变，自带按里程取点）
+│   ├── GeoMath      距离/方位角（Haversine）
+│   └── KmlReader    KML 解析（多路线）
+├── data/            存储
+│   ├── Params       参数（配速/距离/精度）
+│   └── RunLog       跑步记录
+├── net/             联网
+│   ├── UpdateManifest  更新清单
+│   └── UpdateFetcher   多源拉取
+├── service/         定位
+│   └── MockEngine   双 provider 注入
+├── ui/              界面
+│   └── TileLoader   瓦片加载
+└── nfc/             卡片
+    ├── CardLauncher   跳转策略
+    ├── SyntheticTag   Tag 构造
+    └── HostResolver   入口解析
+```
