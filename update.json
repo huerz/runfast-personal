@@ -1,12 +1,12 @@
 {
-  "versionCode": 50,
-  "versionName": "2.5.0",
+  "versionCode": 58,
+  "versionName": "2.6.0",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.5.0/Runfast-v2.5.0.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.5.0/Runfast-v2.5.0.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.6.0/Runfast-v2.6.0.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.6.0/Runfast-v2.6.0.apk"
   ],
-  "changelog": "1. 源码重构：core/data/net/service/ui 五层\n2. 卡片跳转改用 NFC 发现型 Intent\n3. 补 queries 声明 + 诊断功能\n4. 平板双 provider 定位"
+  "changelog": "1. 地图两级视图：默认全校，开始后聚焦跑道\n2. 卫星图换 Esri，清晰度提升 2.6 倍\n3. 修复纯黄色 / 跑道太小 / 弯道被裁三个地图问题\n4. 悬浮窗「终止」改「重置」，点了从头重跑\n5. 终止跑步、清空历史、模拟碰卡加二次确认\n6. 任务栈修复，从桌面回来不再跳首页"
 }
