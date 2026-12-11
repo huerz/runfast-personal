@@ -1,11 +1,11 @@
 {
-  "versionCode": 45,
-  "versionName": "2.4.5",
+  "versionCode": 46,
+  "versionName": "2.4.6",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.4.5/Runfast-v2.4.5.apk"
+    "https://github.com/huerz/runfast-personal/releases/download/v2.4.6/Runfast-v2.4.6.apk"
   ],
-  "changelog": "1. 模拟碰卡改为四级尝试，原始链接优先\n2. 修复「没有应用可以处理这个链接」"
+  "changelog": "1. 恢复 NETWORK provider 注入（平板可用）\n2. 两个 provider 共用时间戳，不会双光标\n3. 模拟碰卡原始链接优先"
 }
