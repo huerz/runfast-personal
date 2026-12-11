@@ -1,11 +1,11 @@
 {
-  "versionCode": 47,
-  "versionName": "2.4.7",
+  "versionCode": 48,
+  "versionName": "2.4.8",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.4.7/Runfast-v2.4.7.apk"
+    "https://github.com/huerz/runfast-personal/releases/download/v2.4.8/Runfast-v2.4.8.apk"
   ],
-  "changelog": "1. 模拟碰卡五级尝试，不指定包名优先\n2. 平板双 provider 定位修复"
+  "changelog": "1. 恢复带伪造 Tag 的跳转（第一优先）\n2. 保留六级降级尝试\n3. 平板双 provider 定位"
 }
