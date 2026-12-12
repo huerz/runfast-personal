@@ -1,12 +1,12 @@
 {
-  "versionCode": 64,
-  "versionName": "2.8.0",
+  "versionCode": 65,
+  "versionName": "2.8.1",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.8.0/Runfast-v2.8.0.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.8.0/Runfast-v2.8.0.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.8.1/Runfast-v2.8.1.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.8.1/Runfast-v2.8.1.apk"
   ],
-  "changelog": "1. 参数页新增「路线库」，从 GitHub 拉取新 KML（三镜像源）\n2. 内置 KML 加密到 1 米一个点（410/468/653 点）\n3. 绘制页保存后自动加载并切到跑步页\n4. 参数页新增「自绘」按钮，直接列出已画路线"
+  "changelog": "1. 【关键】修复 Android 12+ 位置注入失效（补 ProviderProperties 分支）\n2. 注入失败只打日志不抛异常"
 }
