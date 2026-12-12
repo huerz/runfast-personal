@@ -1,12 +1,12 @@
 {
-  "versionCode": 87,
-  "versionName": "3.0.6",
+  "versionCode": 88,
+  "versionName": "3.0.7",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v3.0.6/Runfast-v3.0.6.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v3.0.6/Runfast-v3.0.6.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v3.0.7/Runfast-v3.0.7.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v3.0.7/Runfast-v3.0.7.apk"
   ],
-  "changelog": "1. 全面对齐初版参数：accuracy 0 / variation 0 / satellites 7 / interval 0.3\n2. 必须卸载重装，否则存档旧值不生效"
+  "changelog": "1. 补闭合段插值：每圈末尾不再卡住/跳动\n2. 精度默认 0、变速默认 0、satellites 7（对齐初版）\n3. 必须卸载重装才生效"
 }
