@@ -1,12 +1,12 @@
 {
-  "versionCode": 73,
-  "versionName": "2.9.2",
+  "versionCode": 74,
+  "versionName": "2.9.3",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.2/Runfast-v2.9.2.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.9.2/Runfast-v2.9.2.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.3/Runfast-v2.9.3.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.9.3/Runfast-v2.9.3.apk"
   ],
-  "changelog": "1. 只模拟 GPS，去掉 NETWORK 双写，地图不再出现两个光标\n2. 自检 provider 计数改为 1/1"
+  "changelog": "1. 删掉「按目标距离自动换路线」—— 不再偷偷把你选的轨道换掉\n2. 记住上次的路线（按名字恢复）、目标距离、圈数、配速、变速、海拔、精度\n3. 启动时原样恢复，不再重置"
 }
