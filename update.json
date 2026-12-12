@@ -1,12 +1,12 @@
 {
-  "versionCode": 69,
-  "versionName": "2.8.5",
+  "versionCode": 70,
+  "versionName": "2.8.6",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.8.5/Runfast-v2.8.5.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.8.5/Runfast-v2.8.5.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.8.6/Runfast-v2.8.6.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.8.6/Runfast-v2.8.6.apk"
   ],
-  "changelog": "1. 自检新增「定位源」诊断：网络定位/WiFi扫描/WiFi连接\n2. inject 前复查 provider 启用状态，被系统关掉会自动重开"
+  "changelog": "1. 自检新增 AppOps 模拟位置授权检查（决定性指标）\n2. 定位源诊断（网络定位/WiFi扫描/WiFi连接）\n3. inject 前复查 provider 启用状态"
 }
