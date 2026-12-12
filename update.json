@@ -1,12 +1,12 @@
 {
-  "versionCode": 66,
-  "versionName": "2.8.2",
+  "versionCode": 67,
+  "versionName": "2.8.3",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.8.2/Runfast-v2.8.2.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.8.2/Runfast-v2.8.2.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.8.3/Runfast-v2.8.3.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.8.3/Runfast-v2.8.3.apk"
   ],
-  "changelog": "1. 轨迹文件区重排版：路径全宽、浏览全宽、路线库/绘制/自绘三等分\n2. 修复按钮被挤到裁切的问题"
+  "changelog": "1. 【关键】补 android.permission.NFC，修复读卡一直失败\n2. 主界面地图补父级瓦片回退，缩放不再卡\n3. 全面功能校验 67 项"
 }
