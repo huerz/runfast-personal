@@ -1,12 +1,12 @@
 {
-  "versionCode": 76,
-  "versionName": "2.9.5",
+  "versionCode": 77,
+  "versionName": "2.9.6",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.5/Runfast-v2.9.5.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.9.5/Runfast-v2.9.5.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.6/Runfast-v2.9.6.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.9.6/Runfast-v2.9.6.apk"
   ],
-  "changelog": "1. 恢复 GPS + NETWORK 双写（修步频数据异常）\n2. 两个 provider 坐标/精度/时间戳完全一致，视觉重合"
+  "changelog": "1. 变速幅度默认 15% -> 3%，随机抖动 ±2% -> ±0.5%（修步频异常）\n2. 参数页提示变速幅度建议 ≤5%"
 }
