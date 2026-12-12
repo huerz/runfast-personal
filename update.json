@@ -1,12 +1,12 @@
 {
-  "versionCode": 79,
-  "versionName": "2.9.8",
+  "versionCode": 84,
+  "versionName": "3.0.3",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.8/Runfast-v2.9.8.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.9.8/Runfast-v2.9.8.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v3.0.3/Runfast-v3.0.3.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v3.0.3/Runfast-v3.0.3.apk"
   ],
-  "changelog": "1. dt 限幅：系统压后 handler 时不再位置瞬移（步频异常真因）\n2. 变速改为 90s/37s 长周期缓变，去掉每 tick 随机抖动\n3. 参数页说明改成三档对照"
+  "changelog": "1. tick 循环自愈：断掉后由 20 秒哨兵重新拉起（光标不动的根因）\n2. startForeground 补 foregroundServiceType（types=0x8 已确认生效）\n3. TrackCore 增加 tick 进度与状态变更日志"
 }
