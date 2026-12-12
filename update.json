@@ -1,12 +1,12 @@
 {
-  "versionCode": 70,
-  "versionName": "2.8.6",
+  "versionCode": 71,
+  "versionName": "2.9.0",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.8.6/Runfast-v2.8.6.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.8.6/Runfast-v2.8.6.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.0/Runfast-v2.9.0.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.9.0/Runfast-v2.9.0.apk"
   ],
-  "changelog": "1. 自检新增 AppOps 模拟位置授权检查（决定性指标）\n2. 定位源诊断（网络定位/WiFi扫描/WiFi连接）\n3. inject 前复查 provider 启用状态"
+  "changelog": "1. 开跑前自动检测 AppOps，未授权直接拦下并给出修法\n2. 修复引导：一键复制 ADB 命令 / 跳转开发者选项\n3. 自检页新增「修复授权」按钮\n4. 兼容 API 26-28（unsafeCheckOpNoThrow 是 29+）"
 }
