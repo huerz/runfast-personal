@@ -1,12 +1,12 @@
 {
-  "versionCode": 67,
-  "versionName": "2.8.3",
+  "versionCode": 68,
+  "versionName": "2.8.4",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.8.3/Runfast-v2.8.3.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.8.3/Runfast-v2.8.3.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.8.4/Runfast-v2.8.4.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.8.4/Runfast-v2.8.4.apk"
   ],
-  "changelog": "1. 【关键】补 android.permission.NFC，修复读卡一直失败\n2. 主界面地图补父级瓦片回退，缩放不再卡\n3. 全面功能校验 67 项"
+  "changelog": "1. 新增「定位自检」：模拟位置应用/provider注册/注入统计一目了然\n2. 自检里可一键测试注入\n3. startService 改 startForegroundService"
 }
