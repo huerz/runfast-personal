@@ -1,12 +1,12 @@
 {
-  "versionCode": 84,
-  "versionName": "3.0.3",
+  "versionCode": 85,
+  "versionName": "3.0.4",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v3.0.3/Runfast-v3.0.3.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v3.0.3/Runfast-v3.0.3.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v3.0.4/Runfast-v3.0.4.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v3.0.4/Runfast-v3.0.4.apk"
   ],
-  "changelog": "1. tick 循环自愈：断掉后由 20 秒哨兵重新拉起（光标不动的根因）\n2. startForeground 补 foregroundServiceType（types=0x8 已确认生效）\n3. TrackCore 增加 tick 进度与状态变更日志"
+  "changelog": "1. 通知栏中文化（模拟定位运行中 / 悬浮窗已就绪 等 5 条）\n2. 通知渠道名一并中文化"
 }
