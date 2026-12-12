@@ -1,12 +1,12 @@
 {
-  "versionCode": 85,
-  "versionName": "3.0.4",
+  "versionCode": 86,
+  "versionName": "3.0.5",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v3.0.4/Runfast-v3.0.4.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v3.0.4/Runfast-v3.0.4.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v3.0.5/Runfast-v3.0.5.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v3.0.5/Runfast-v3.0.5.apk"
   ],
-  "changelog": "1. 通知栏中文化（模拟定位运行中 / 悬浮窗已就绪 等 5 条）\n2. 通知渠道名一并中文化"
+  "changelog": "1. 精度默认 8 -> 0（对齐最初版，修复步频为 0）\n2. setAccuracy(0) 时给 0.01 兜底"
 }
