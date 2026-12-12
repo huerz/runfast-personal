@@ -1,12 +1,12 @@
 {
-  "versionCode": 75,
-  "versionName": "2.9.4",
+  "versionCode": 76,
+  "versionName": "2.9.5",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.4/Runfast-v2.9.4.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.9.4/Runfast-v2.9.4.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.5/Runfast-v2.9.5.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.9.5/Runfast-v2.9.5.apk"
   ],
-  "changelog": "1. 自绘路线新增「自动矫正」：去抖 + 平滑 + 闭合 + 3米等距重采样\n2. 矫正后显示点数与周长变化"
+  "changelog": "1. 恢复 GPS + NETWORK 双写（修步频数据异常）\n2. 两个 provider 坐标/精度/时间戳完全一致，视觉重合"
 }
