@@ -1,12 +1,12 @@
 {
-  "versionCode": 72,
-  "versionName": "2.9.1",
+  "versionCode": 73,
+  "versionName": "2.9.2",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.1/Runfast-v2.9.1.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.9.1/Runfast-v2.9.1.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.2/Runfast-v2.9.2.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.9.2/Runfast-v2.9.2.apk"
   ],
-  "changelog": "1. 目标公里宽容解析（10km/10公里 都认），开跑时显示实际生效值\n2. 跑动中换路线直接拦下，不再静默失效\n3. GeoService 每20秒复查 AppOps，授权被收回立刻通知"
+  "changelog": "1. 只模拟 GPS，去掉 NETWORK 双写，地图不再出现两个光标\n2. 自检 provider 计数改为 1/1"
 }
