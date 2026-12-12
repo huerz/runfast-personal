@@ -1,12 +1,12 @@
 {
-  "versionCode": 71,
-  "versionName": "2.9.0",
+  "versionCode": 72,
+  "versionName": "2.9.1",
   "url": "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
   "urls": [
     "https://huerz.github.io/runfast-personal/Runfast-latest.apk",
     "https://gcore.jsdelivr.net/gh/huerz/runfast-personal@main/Runfast-latest.apk",
-    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.0/Runfast-v2.9.0.apk",
-    "https://github.com/huerz/runfast-personal/releases/download/v2.9.0/Runfast-v2.9.0.apk"
+    "https://gh-proxy.com/https://github.com/huerz/runfast-personal/releases/download/v2.9.1/Runfast-v2.9.1.apk",
+    "https://github.com/huerz/runfast-personal/releases/download/v2.9.1/Runfast-v2.9.1.apk"
   ],
-  "changelog": "1. 开跑前自动检测 AppOps，未授权直接拦下并给出修法\n2. 修复引导：一键复制 ADB 命令 / 跳转开发者选项\n3. 自检页新增「修复授权」按钮\n4. 兼容 API 26-28（unsafeCheckOpNoThrow 是 29+）"
+  "changelog": "1. 目标公里宽容解析（10km/10公里 都认），开跑时显示实际生效值\n2. 跑动中换路线直接拦下，不再静默失效\n3. GeoService 每20秒复查 AppOps，授权被收回立刻通知"
 }
